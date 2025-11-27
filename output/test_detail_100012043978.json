@@ -1,0 +1,170 @@
+{
+  "sku": "100012043978",
+  "spu": "",
+  "name": "",
+  "short_name": "",
+  "brand": "",
+  "brand_id": "",
+  "category": {
+    "cat1_id": "12259",
+    "cat1_name": "酒类",
+    "cat2_id": "12260",
+    "cat2_name": "白酒",
+    "cat3_id": "9435",
+    "cat3_name": "白酒",
+    "breadcrumb": "酒类 > 白酒 > 白酒 > 茅台（MOUTAI）"
+  },
+  "price": {
+    "current_price": 1499,
+    "original_price": 0,
+    "plus_price": 0,
+    "lowest_price_30d": 0.0,
+    "discount_rate": 0.0,
+    "has_coupon": false,
+    "coupon_info": "",
+    "coupon_value": 0.0,
+    "promotion_tags": [],
+    "full_reduction": "",
+    "gift_info": ""
+  },
+  "sales": {
+    "comment_count": 0,
+    "good_rate": 0,
+    "good_count": 0,
+    "medium_count": 0,
+    "bad_count": 0,
+    "image_count": 0,
+    "video_count": 0,
+    "after_count": 0,
+    "sales_volume": "",
+    "rank_in_category": 0,
+    "follow_count": 0,
+    "hot_tags": []
+  },
+  "shop": {
+    "shop_id": "",
+    "shop_name": "",
+    "shop_type": "京东自营",
+    "is_self_operated": true,
+    "score_service": 0,
+    "score_delivery": 0,
+    "score_product": 0,
+    "score_overall": 0.0,
+    "vs_industry_service": "",
+    "vs_industry_delivery": "",
+    "vs_industry_product": "",
+    "follower_count": 0,
+    "product_count": 0,
+    "shop_age": "",
+    "shop_url": ""
+  },
+  "spec": {
+    "brand": "",
+    "model": "",
+    "weight": "",
+    "origin": "",
+    "warranty": "",
+    "specs": {}
+  },
+  "variants": [
+    {
+      "sku_id": "100012043978",
+      "name": "1499(需预约)",
+      "image": "https://img13.360buyimg.com/n9/s28x28_jfs/t1/342152/25/20662/105903/6904c93bF5c98d5b8/05d56c8453408ebc.png.avif",
+      "price": 0.0,
+      "stock_status": "",
+      "is_current": true
+    },
+    {
+      "sku_id": "100275995004",
+      "name": "500ml单瓶装",
+      "image": "https://img14.360buyimg.com/n9/s28x28_jfs/t1/338179/30/20906/91943/69001ef6F72f5d52a/283b8429d4d32421.png.avif",
+      "price": 0.0,
+      "stock_status": "",
+      "is_current": false
+    },
+    {
+      "sku_id": "100288989668",
+      "name": "500ml双支装",
+      "image": "https://img13.360buyimg.com/n9/s28x28_jfs/t1/330812/38/22808/380140/68edd052F9406fcc5/4dc343b806a22b46.png.avif",
+      "price": 0.0,
+      "stock_status": "",
+      "is_current": false
+    },
+    {
+      "sku_id": "100271324102",
+      "name": "500ml整箱装",
+      "image": "https://img12.360buyimg.com/n9/s28x28_jfs/t1/327582/6/23705/83428/68d537cbF21e8ecef/f64bc9a482280781.png.avif",
+      "price": 0.0,
+      "stock_status": "",
+      "is_current": false
+    },
+    {
+      "sku_id": "100015179776",
+      "name": "1000ml单瓶装",
+      "image": "https://img11.360buyimg.com/n9/s28x28_jfs/t1/348526/22/20302/91566/6902d840F31802282/36dddb473a096d01.png.avif",
+      "price": 0.0,
+      "stock_status": "",
+      "is_current": false
+    },
+    {
+      "sku_id": "100057489133",
+      "name": "1000ml整箱装",
+      "image": "https://img13.360buyimg.com/n9/s28x28_jfs/t1/338900/35/26672/87409/6902efc8F02afd92c/74f709b6308b114a.png.avif",
+      "price": 0.0,
+      "stock_status": "",
+      "is_current": false
+    },
+    {
+      "sku_id": "100278821806",
+      "name": "马年生肖黄金礼盒",
+      "image": "https://img11.360buyimg.com/n9/s28x28_jfs/t1/345646/29/11582/180975/68ea4004Ffff60005/4a97eaaf08fc702c.jpg.avif",
+      "price": 0.0,
+      "stock_status": "",
+      "is_current": false
+    }
+  ],
+  "images": {
+    "main_images": [
+      "jfs/t1/342152/25/20662/105903/6904c93bF5c98d5b8/05d56c8453408ebc.png.avif",
+      "jfs/t1/328343/40/20658/89686/68c8f511Fbe85d4bc/e7ed9d2dc2c37101.jpg.avif",
+      "jfs/t1/344008/3/7302/90527/68d4b861Fa01094a5/58d530ba1ae5d281.jpg.avif",
+      "jfs/t1/316300/15/16504/167977/68733f25Fcd737f25/56daad8924495e82.jpg.avif",
+      "jfs/t1/286596/36/19047/137401/68733f26F1ced514f/960ddd2bff15f0c7.jpg.avif",
+      "jfs/t1/97097/12/15694/245806/5e7373e6Ec4d1b0ac/9d8c13728cc2544d.jpg.avif",
+      "jfs/t1/109098/40/9431/126303/5e7373e7E79a2dd66/e94ed3b12c44a0ca.jpg.avif",
+      "jfs/t1/90090/20/15871/328904/5e7373e7Ea73d6cd8/17eebe78d5a7b8d0.jpg.avif"
+    ],
+    "detail_images": [],
+    "video_url": ""
+  },
+  "comment_summary": {
+    "total_count": 0,
+    "good_rate": 0.0,
+    "positive_keywords": [],
+    "negative_keywords": [],
+    "top_good_comment": "",
+    "top_bad_comment": "",
+    "buyer_concerns": []
+  },
+  "logistics": {
+    "delivery_area": "",
+    "delivery_time": "",
+    "is_211": false,
+    "is_free_shipping": false,
+    "shipping_fee": 0.0
+  },
+  "status": "在售",
+  "stock_status": "甘肃兰州市安宁区安宁堡街道",
+  "is_jd_logistics": true,
+  "is_7day_return": true,
+  "is_authentic": false,
+  "search_keyword": "",
+  "search_rank": 0,
+  "page_num": 0,
+  "url": "https://item.jd.com/100012043978.html",
+  "mobile_url": "https://item.m.jd.com/product/100012043978.html",
+  "crawl_time": "2025-11-28T00:55:47.843183",
+  "update_time": "",
+  "data_source": "detail"
+}

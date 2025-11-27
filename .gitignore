@@ -1,0 +1,56 @@
+# 忽略文件
+
+# 环境变量（包含敏感信息）
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# 虚拟环境
+venv/
+.venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 日志
+logs/
+*.log
+
+# 输出数据（可选，如果数据敏感的话）
+# output/
+
+# 调试文件
+debug_*.py
+debug_*.html
+debug_*.png
+analyze_*.py
+deep_analyze.py
+*_debug.png
+*_screenshot.png
+final_screenshot.png
+search_result.png
+search_debug.png
+
+# 临时测试文件
+test_*.py
+final_test.py
+
+# 浏览器状态
+data/browser_state.json
+
+# 系统文件
+.DS_Store
+Thumbs.db

@@ -1,0 +1,149 @@
+version: '3.8'
+
+services:
+  # 京东爬虫服务
+  jd-crawler:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: jd-crawler
+    restart: always
+    depends_on:
+      - redis
+      - mongodb
+    networks:
+      - jd-net
+    volumes:
+      - ./logs:/app/logs
+      - ./data:/app/data
+    environment:
+      # Redis配置
+      - REDIS_HOST=redis
+      - REDIS_PORT=6379
+      - REDIS_DB=0
+      - REDIS_PASSWORD=
+      # MongoDB配置
+      - MONGO_HOST=mongodb
+      - MONGO_PORT=27017
+      - MONGO_DB=jd_product
+      - MONGO_COLLECTION=products
+      - MONGO_USER=
+      - MONGO_PASSWORD=
+      # 爬虫配置
+      - CRAWLER_THREADS=10
+      - REQUEST_DELAY=2
+      - RETRY_TIMES=3
+      - TIMEOUT=30
+      # 代理配置
+      - USE_PROXY=false
+      - PROXY_API=https://api.example.com/proxy
+      # 验证码配置
+      - CAPTCHA_API_KEY=
+      - CAPTCHA_TIMEOUT=60
+      # 日志级别
+      - LOG_LEVEL=INFO
+    # 资源限制
+    deploy:
+      resources:
+        limits:
+          cpus: '2'
+          memory: 2G
+        reservations:
+          cpus: '0.5'
+          memory: 512M
+
+  # Redis服务（任务队列和缓存）
+  redis:
+    image: redis:6.2-alpine
+    container_name: jd-redis
+    restart: always
+    networks:
+      - jd-net
+    volumes:
+      - redis-data:/data
+    ports:
+      - "6379:6379"
+    command: redis-server --appendonly yes --requirepass "$REDIS_PASSWORD" 2>&1
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 5s
+    deploy:
+      resources:
+        limits:
+          memory: 1G
+        reservations:
+          memory: 256M
+
+  # MongoDB服务（数据存储）
+  mongodb:
+    image: mongo:5.0
+    container_name: jd-mongodb
+    restart: always
+    networks:
+      - jd-net
+    volumes:
+      - mongo-data:/data/db
+      - mongo-config:/data/configdb
+    ports:
+      - "27017:27017"
+    environment:
+      - MONGO_INITDB_DATABASE=jd_product
+      # 如需启用认证，取消下面两行注释并设置密码
+      # - MONGO_INITDB_ROOT_USERNAME=admin
+      # - MONGO_INITDB_ROOT_PASSWORD=secure_password
+    healthcheck:
+      test: ["CMD", "mongo", "--eval", "db.adminCommand('ping')"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 5s
+    deploy:
+      resources:
+        limits:
+          cpus: '1'
+          memory: 4G
+        reservations:
+          cpus: '0.5'
+          memory: 1G
+
+  # MongoDB管理界面（可选）
+  mongo-express:
+    image: mongo-express:latest
+    container_name: jd-mongo-express
+    restart: always
+    depends_on:
+      - mongodb
+    networks:
+      - jd-net
+    ports:
+      - "8081:8081"
+    environment:
+      - ME_CONFIG_MONGODB_SERVER=mongodb
+      - ME_CONFIG_MONGODB_PORT=27017
+      - ME_CONFIG_BASICAUTH_USERNAME=admin
+      - ME_CONFIG_BASICAUTH_PASSWORD=password
+      # 如果MongoDB启用了认证，取消下面两行注释
+      # - ME_CONFIG_MONGODB_ADMINUSERNAME=admin
+      # - ME_CONFIG_MONGODB_ADMINPASSWORD=secure_password
+    deploy:
+      resources:
+        limits:
+          memory: 256M
+        reservations:
+          memory: 128M
+
+networks:
+  jd-net:
+    driver: bridge
+    name: jd-net
+
+volumes:
+  redis-data:
+    driver: local
+  mongo-data:
+    driver: local
+  mongo-config:
+    driver: local
