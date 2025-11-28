@@ -34,7 +34,7 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, BASE_DIR)
 
 from jd_crawler.models.product import ProductData, get_simple_csv_headers
-from jd_crawler.spiders.detail_spider import ProductDetailSpider
+from jd_crawler.spiders.detail_spider_v2 import ProductDetailSpiderV2 as ProductDetailSpider
 from jd_crawler.spiders.comment_spider import CommentSpider
 from jd_crawler.spiders.shop_spider import ShopSpider, ShopData
 

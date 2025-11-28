@@ -1,0 +1,100 @@
+[
+  {
+    "sku": "10107410320752",
+    "name": "荣耀机通用蓝牙手表GT4Pro顶配多功能心率血压血氧智能健康监测 顶配款*黑胶带 新款上架",
+    "brand": "",
+    "url": "https://item.jd.com/10107410320752.html",
+    "price": {
+      "current": 111,
+      "original": 0,
+      "discount_rate": 0.0
+    },
+    "sales": {
+      "comment_count": 2000,
+      "good_rate": 97.0,
+      "good_count": 200,
+      "medium_count": 12,
+      "bad_count": 4,
+      "image_count": 100,
+      "video_count": 16,
+      "after_count": 19,
+      "hot_tags": []
+    },
+    "shop": {
+      "name": "米詅医疗保健旗舰店",
+      "type": "品牌旗舰店",
+      "id": "16007635",
+      "is_self": false,
+      "score_overall": 0.0,
+      "score_service": 0.0,
+      "score_delivery": 0.0,
+      "score_product": 0.0
+    },
+    "category": {
+      "breadcrumb": "医疗保健 > 保健器械 > 智能健康",
+      "cat1": "医疗保健",
+      "cat2": "保健器械",
+      "cat3": "智能健康"
+    },
+    "spec": {},
+    "images": [
+      "jfs/t1/225706/20/21173/83076/6676e64aFc6f31ced/0157b34c848fd7a7.jpg.avif",
+      "jfs/t1/246286/19/10004/44858/6676e643Fed6cff7e/756876a27217979d.jpg.avif",
+      "jfs/t1/104089/20/51629/121253/66ed3876F44aebf16/aeddf26d6d0b0d4f.jpg.avif",
+      "jfs/t1/237320/15/20604/77427/6676e643F5a1c6f97/8a3bd5cd45478dcf.jpg.avif"
+    ],
+    "variants_count": 13,
+    "crawl_time": "2025-11-28T11:40:00.779037"
+  },
+  {
+    "sku": "100012043978",
+    "name": "茅台飞天 53%vol  500ml 贵州茅台酒（带杯）【需预约购买】",
+    "brand": 12310,
+    "url": "https://item.jd.com/100012043978.html",
+    "price": {
+      "current": 1499,
+      "original": 0,
+      "discount_rate": 0.0
+    },
+    "sales": {
+      "comment_count": 2000000,
+      "good_rate": 99.0,
+      "good_count": 1000000,
+      "medium_count": 1000,
+      "bad_count": 2000,
+      "image_count": 200000,
+      "video_count": 20000,
+      "after_count": 20000,
+      "hot_tags": []
+    },
+    "shop": {
+      "name": "",
+      "type": "POP店铺",
+      "id": 1000475228,
+      "is_self": "",
+      "score_overall": 0.0,
+      "score_service": 0.0,
+      "score_delivery": 0.0,
+      "score_product": 0.0
+    },
+    "category": {
+      "breadcrumb": "酒类 > 白酒 > 白酒 > 茅台（MOUTAI）",
+      "cat1": "酒类",
+      "cat2": "白酒",
+      "cat3": "白酒"
+    },
+    "spec": {},
+    "images": [
+      "jfs/t1/342152/25/20662/105903/6904c93bF5c98d5b8/05d56c8453408ebc.png.avif",
+      "jfs/t1/328343/40/20658/89686/68c8f511Fbe85d4bc/e7ed9d2dc2c37101.jpg.avif",
+      "jfs/t1/344008/3/7302/90527/68d4b861Fa01094a5/58d530ba1ae5d281.jpg.avif",
+      "jfs/t1/316300/15/16504/167977/68733f25Fcd737f25/56daad8924495e82.jpg.avif",
+      "jfs/t1/286596/36/19047/137401/68733f26F1ced514f/960ddd2bff15f0c7.jpg.avif",
+      "jfs/t1/97097/12/15694/245806/5e7373e6Ec4d1b0ac/9d8c13728cc2544d.jpg.avif",
+      "jfs/t1/109098/40/9431/126303/5e7373e7E79a2dd66/e94ed3b12c44a0ca.jpg.avif",
+      "jfs/t1/90090/20/15871/328904/5e7373e7Ea73d6cd8/17eebe78d5a7b8d0.jpg.avif"
+    ],
+    "variants_count": 8,
+    "crawl_time": "2025-11-28T11:40:14.529259"
+  }
+]
